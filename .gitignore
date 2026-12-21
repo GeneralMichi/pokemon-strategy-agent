@@ -1,0 +1,23 @@
+# Entorno y secretos
+.env
+.venv/
+venv/
+ENV/
+
+# Caché de Python y herramientas
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Caché local de PokeAPI y sesiones ADK
+.cache/
+.adk/
+
+# Empaquetados locales
+*.zip
+dist/
+build/
+*.egg-info/
